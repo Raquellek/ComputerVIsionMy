@@ -1,0 +1,47 @@
+# Hugging Face artifact candidates
+
+These files are excluded from GitHub and are better suited for a Hugging Face model or dataset repository.
+
+./AR/model.glb
+./Image proccessing lab/Archive.zip
+./Image proccessing lab/Lab-1-1.0.pdf
+./Image proccessing lab/Lab4,5,6.zip
+./Image proccessing lab/cs224 image processing midterm2.pdf
+./Image proccessing lab/imageprocessing456_sample.ipynb.zip
+./Image proccessing lab/imageprocessinglab910.zip
+./Image proccessing lab/lab 1112.zip
+./Image proccessing lab/lab7.ipynb.zip
+./Image processing/13-ScaleSpace.pdf
+./Image processing/15889427185. ӨНГӨНИЙ ТЕХНОЛОГИЙН СУДАЛГАА БА ЗАРИМ ҮР ДҮНГЭЭС.pdf
+./Image processing/16-KeyPointDetection-converted.pdf
+./Image processing/1612.01601.pdf
+./Image processing/25031706.pdf
+./Image processing/ART20179794.pdf
+./Image processing/Chapter_11_Representation_and_Description.pdf
+./Image processing/ImageFiltering-Lecture5.pdf
+./Image processing/Lect-5 - mn.pdf
+./Image processing/Lecture-1.pdf
+./Image processing/Lecture-2-1.pdf
+./Image processing/Lecture-2.pdf
+./Image processing/Lecture-3.v1.pdf
+./Image processing/OpenCV_ Histograms - 2_ Histogram Equalization.pdf
+./Image processing/Rafael C. Gonzalez, Richard E. Woods - Digital Image Processing (2008, Prentice Hall).pdf
+./Image processing/lec10.pdf
+./Image processing/lec6-v2.pdf
+./Image processing/lec7_v2-mn.pdf
+./Image processing/lec9-v1.pdf
+./Image processing/lecture04.pdf
+./Image processing/lecture10_edges.pdf
+./Image processing/lecture11.pdf
+./Image processing/lecture12-last.pdf
+./Image processing/lecture13.pdf
+./Image processing/lecture_note-11.pdf
+./Image processing/Лекц №2.pdf
+./Kalman-filter-mongolia-master/Kalman_result1.avi
+./Kalman-filter-mongolia-master/test.avi
+./Lane detect test data.mp4
+./bie daalt1/bie daalt1/bie daalt1 udirdamj 2025.pdf
+./kalman/tennis_ball.mp4
+./lane.mp4
+./lane_1.mp4
+./output_hud.mp4

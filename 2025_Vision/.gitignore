@@ -1,0 +1,35 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv*/
+venv/
+env/
+opencv_env/
+.env
+.env.*
+
+# Generated and large binary artifacts
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.glb
+*.obj
+*.stl
+
+# Course PDFs and local reference drops: keep local, do not push to GitHub.
+*.pdf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+

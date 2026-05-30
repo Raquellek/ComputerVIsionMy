@@ -1,0 +1,41 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv*/
+venv/
+env/
+opencv_env/
+.env
+.env.*
+.codex
+.agents/
+
+# Generated and large artifacts
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.glb
+*.obj
+*.stl
+*.pdf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+__MACOSX/
+**/__MACOSX/
